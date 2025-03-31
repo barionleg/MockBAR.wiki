@@ -44,3 +44,5 @@ ERICSSON Эрикцуни это про аромат эрекции, если б
 https://github.com/composarc/commonmark/wiki
 
 ![image](https://github.com/user-attachments/assets/c6cc4ec9-476d-4967-9f4d-efac4336b486)
+
+https://lidar.asia/aerialphotography/aerofotosyomka-vtoroj-mirovoj-vojny/
